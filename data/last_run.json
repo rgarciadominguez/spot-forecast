@@ -1,1 +1,1 @@
-{"started":"2026-11-29T12:37+00:00","obs":{"flecha":73,"ipma":278,"aemet":333},"fc_error":"GET falló tras 3 intentos: https://api.open-meteo.com/v1/forecast -> 503 {\"error\":true,\"reason\":\"The service is overloaded\"}","backfill":{"status":"nada pendiente"},"spots_built":23,"seconds":249}
+{"started":"2026-11-29T17:50+00:00","obs":{"flecha":73,"ipma":278,"aemet":331},"backfill":{"status":"nada pendiente"},"spots_built":23,"seconds":18}
