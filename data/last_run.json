@@ -1,1 +1,1 @@
-{"started":"2026-12-02T00:24+00:00","obs":{"flecha":73,"ipma":277,"aemet":306},"snapshots":23,"fc_error":"GET falló tras 3 intentos: https://previous-runs-api.open-meteo.com/v1/forecast -> HTTPSConnectionPool(host='previous-runs-api.open-meteo.com', port=443): Read timed out. (read timeout=180)","backfill":{"status":"nada pendiente"},"spots_built":23,"seconds":666}
+{"started":"2026-12-02T10:51+00:00","obs":{"flecha":73,"ipma":278,"aemet":332},"backfill":{"status":"nada pendiente"},"spots_built":23,"seconds":17}
