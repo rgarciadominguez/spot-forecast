@@ -1,1 +1,1 @@
-{"started":"2026-12-30T15:08+00:00","obs":{"flecha":73,"ipma":278,"aemet":307},"snapshots":23,"backfill":{"status":"nada pendiente"},"spots_built":23,"seconds":20}
+{"started":"2026-12-30T18:04+00:00","obs":{"flecha":73,"ipma":278,"aemet":307},"snapshots":23,"fc_rows":66240,"backfill":{"status":"nada pendiente"},"spots_built":23,"seconds":395}
