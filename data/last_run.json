@@ -1,1 +1,1 @@
-{"started":"2027-01-02T06:10+00:00","obs":{"flecha":73,"ipma":269,"aemet":0},"snapshots":23,"fc_rows":66240,"backfill":{"status":"nada pendiente"},"spots_built":23,"seconds":406}
+{"started":"2027-01-02T07:11+00:00","obs":{"flecha":73,"ipma":268,"aemet":0,"meteostat_08495":30,"meteostat_08025":30,"meteostat_08021":30,"meteostat_LPCS0":13,"meteostat_08451":25},"backfill":{"status":"nada pendiente"},"spots_built":23,"seconds":176}
